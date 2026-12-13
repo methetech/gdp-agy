@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "git-diff-patcher",
+  "displayName": "Git Diff Patcher",
+  "version": "1.0.0",
+  "description": "The infrastructure for AI work. Connect Antigravity to Git Diff Patcher for task continuity, multi-agent coordination, controlled execution, and evidence-backed verification.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find my ongoing GDP work, recover the latest context and evidence, and show what needs attention.",
+    "Show which devices and external agents are available, and suggest how we can coordinate my task.",
+    "Inspect my selected workspace, propose a focused change, and plan the checks needed to verify it."
+  ],
+  "author": {
+    "name": "Me the Tech",
+    "url": "https://methe.tech/"
+  },
+  "homepage": "https://mcp.methe.tech/gdp",
+  "repository": "https://github.com/methetech/gdp-agy",
+  "license": "Proprietary",
+  "keywords": [
+    "mcp",
+    "git",
+    "developer-tools",
+    "agent-coordination",
+    "task-continuity",
+    "verification"
+  ]
+}
