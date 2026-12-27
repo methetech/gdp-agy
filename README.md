@@ -91,4 +91,6 @@ Download and connect GDP Desktop from [methe.tech/help/gdp/what-is-gdp](https://
 
 ---
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/methetech-gdp-agy-veev84?v=b8bf7056c161d3a31abfe6d21e6f7a98)](https://m8ven.ai/mcp/methetech-gdp-agy-veev84?s=readme)
+
 Copyright Me the Tech. Plugin packaging and the Git Diff Patcher service are proprietary; bundled workflow skills are redistributed from [Feed](https://feed.methe.tech) under the MIT License (see each skill's `LICENSE` file).
