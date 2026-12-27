@@ -16,7 +16,7 @@
   },
   "homepage": "https://mcp.methe.tech/gdp",
   "repository": "https://github.com/methetech/gdp-agy",
-  "license": "Proprietary",
+  "license": "MIT",
   "keywords": [
     "mcp",
     "git",
