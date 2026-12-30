@@ -84,6 +84,7 @@ Download and connect GDP Desktop from [methe.tech/help/gdp/what-is-gdp](https://
 
 - **GDP Portal:** https://mcp.methe.tech/gdp
 - **Product Guide & GDP Desktop Setup:** https://methe.tech/help/gdp/what-is-gdp/
+- **Google Search Console, GA4, GTM & Merchant Center MCP Guide:** https://methe.tech/blog/google-search-console-ga4-gtm-mcp-guide
 - **Feed Open Skills Catalog:** https://feed.methe.tech
 - **Support:** https://methe.tech/contact
 - **Privacy Policy:** https://methe.tech/privacy-policy
